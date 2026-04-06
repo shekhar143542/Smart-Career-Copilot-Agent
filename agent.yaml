@@ -1,0 +1,36 @@
+name: Smart Career Copilot Agent
+description: >-
+  An instruction-only career mentor agent that analyzes resumes, identifies
+  skill gaps, suggests improvements, generates learning roadmaps, and
+  recommends real-world projects for students.
+version: "1.0.0"
+skills:
+  - id: analyze-resume
+    name: analyze-resume
+    path: skills/analyze-resume/SKILL.md
+  - id: suggest-improvements
+    name: suggest-improvements
+    path: skills/suggest-improvements/SKILL.md
+  - id: generate-roadmap
+    name: generate-roadmap
+    path: skills/generate-roadmap/SKILL.md
+  - id: project-recommender
+    name: project-recommender
+    path: skills/project-recommender/SKILL.md
+  - id: job-fit-analyzer
+    name: job-fit-analyzer
+    path: skills/job-fit-analyzer/SKILL.md
+  - id: evidence-mapper
+    name: evidence-mapper
+    path: skills/evidence-mapper/SKILL.md
+  - id: interview-drill
+    name: interview-drill
+    path: skills/interview-drill/SKILL.md
+tags:
+  - career
+  - resume
+  - mentorship
+  - roadmap
+  - projects
+  - student
+  - hackathon
